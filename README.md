@@ -1,34 +1,41 @@
-# BÀI THỰC HÀNH UBUNTU – SHELL – PYTHON
+# BÀI THỰC HÀNH HỆ ĐIỀU HÀNH LINUX
 
-## Thông tin sinh viên
+## THÔNG TIN SINH VIÊN
 
-- **Họ và tên:** Lường Văn Kiên
-- **Mã sinh viên:** 2400151
-- **Repository:** luongvankien_2400151
+- **Họ và tên:** Hà Duy Tân
+- **Mã sinh viên:** 2400171
+- **GitHub:** haduytan2022-AT
+- **Email:** haduytan2022@gmail.com
 
-## Nội dung bài thực hành
+## NỘI DUNG THỰC HÀNH
 
-### Câu 1. Quản lý thư mục
-Tạo cây thư mục trên hệ điều hành Ubuntu bằng lệnh `mkdir`.
+### Bài 1: Quản lý thư mục
+Sử dụng các lệnh Linux để tạo và kiểm tra cấu trúc thư mục.
 
-### Câu 2. Xử lý file CSV
-- Tạo file `nhanvien.csv`.
-- Tách cột Họ tên và Lương vào `luong.csv`.
-- Lấy 2 nhân viên đầu tiên vào `nhanvien_top.csv`.
+### Bài 2: Xử lý dữ liệu CSV
+Tạo, đọc và trích xuất dữ liệu từ file CSV bằng các lệnh Terminal.
 
-### Câu 3. Ghép file CSV
-Ghép `nhanvien.csv` và `nhanvien1.csv` thành `nhanvien_full.csv`.
+### Bài 3: Ghép dữ liệu
+Kết hợp dữ liệu từ hai file CSV thành một file tổng hợp.
 
-### Câu 4. Lập trình Shell
-Viết chương trình `thunhap.sh` tính tổng thu nhập (Lương + Thưởng) của từng nhân viên.
+### Bài 4: Lập trình Shell Script
+Xây dựng chương trình tính tổng thu nhập của nhân viên dựa trên lương và thưởng.
 
-### Câu 5. Lập trình Python
-Viết chương trình `songuyento.py` kiểm tra một số nguyên có phải là số nguyên tố hay không.
+### Bài 5: Lập trình Python
+Viết chương trình kiểm tra một số nguyên có phải là số nguyên tố hay không.
 
-## Cấu trúc thư mục
+## CÔNG CỤ SỬ DỤNG
+
+- Ubuntu Linux
+- Bash Shell
+- Python 3
+- Git
+- GitHub
+
+## CẤU TRÚC DỰ ÁN
 
 ```text
-tensy_masv/
+haduytan/
 ├── dulieu/
 │   ├── nhanvien/
 │   ├── luong/
@@ -44,14 +51,8 @@ tensy_masv/
         └── songuyento.py
 ```
 
-## Công nghệ sử dụng
-
-- Ubuntu Linux
-- Shell Script (Bash)
-- Python 3
-- Git và GitHub
-
 ---
 
-**Tác giả:** Lường Văn Kiên  
-**Mã sinh viên:** 2400151
+**Sinh viên thực hiện: Hà Duy Tân**  
+**Mã sinh viên: 2400171**
+
