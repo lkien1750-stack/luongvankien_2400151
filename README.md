@@ -2,10 +2,10 @@
 
 ## THÔNG TIN SINH VIÊN
 
-- **Họ và tên:** Hà Duy Tân
-- **Mã sinh viên:** 2400171
-- **GitHub:** haduytan2022-AT
-- **Email:** haduytan2022@gmail.com
+- **Họ và tên:** Lường Văn Kiên
+- **Mã sinh viên:** 2400151
+- **GitHub:** lkien1750-stack
+- **Email:** lkien1750@gmail.com
 
 ## NỘI DUNG THỰC HÀNH
 
@@ -53,6 +53,6 @@ haduytan/
 
 ---
 
-**Sinh viên thực hiện: Hà Duy Tân**  
-**Mã sinh viên: 2400171**
+**Sinh viên thực hiện: Lường Văn Kiên**  
+**Mã sinh viên: 2400151**
 
